@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2027-01-01T00:41:21.7829305+08:00",
+    "updated_at":  "2027-01-01T01:19:31.8549601+08:00",
     "windows":  {
                     "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.14.0/TTSTW_Setup_v2.14.0.exe",
-                    "version":  "2.14.0",
-                    "installer_sha256":  "f997cf9d0a66bedd725436f36784d547be7064d0ca78c94a8cd67bea02913949",
-                    "notes":  "3 顆旗艦引擎品質全面突破 96–98 分：BlueMagpie 啟用 Combined 雙參考複製（97 分）、媠聲台語升級 40 步＋CFG 滑桿＋空氣感母帶並修正阿嬤／飯後食等台語詞庫與音節擇優（96 分，-66.5 dB 零底噪）、VoxCPM2 新增自錄參考音自動降噪與 14 組醫療／日常破音字校正並修復緊湊語速 p5 底噪誤判（97–98 分）。"
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.15.0/TTSTW_Setup_v2.15.0.exe",
+                    "version":  "2.15.0",
+                    "installer_sha256":  "885a387afdff1aef52ff2caf1d15f6ea025387400cea3537ee7af2c87dd4fc7b",
+                    "notes":  "9 組跨領域極限語料實測調校（3 顆旗艦達 97–98 分）：新增台灣數字符號正規化（修正 NT$ 3,500、120/80 mmHg 誤讀成分數、37.5°C/38.5℃ 攝氏度、範圍與時間）、藍鵲台灣句尾啦/喔尾音柔化（中英 Podcast CER 0.00%、衛教 CER 6.64%→1.39%）、修正 Auto-QA 英文 Dr./OB-GYN/% 假性誤判，以及補完 12 項媠聲台語診間／日常口語詞庫（腹肚疼、頭眩、拍針、較濟歇睏、lóng ài、毋免煩惱、較細膩、感覺、âu-lîng thiànn 等）。"
                 }
 }
