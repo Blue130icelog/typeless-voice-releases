@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2026-12-31T23:14:22.5683326+08:00",
+    "updated_at":  "2026-12-31T23:50:45.2386479+08:00",
     "windows":  {
                     "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.12.0/TypelessVoice_Setup_v2.12.0.exe",
-                    "version":  "2.12.0",
-                    "installer_sha256":  "7eb05730a35f1cbb8765d68b8e608b356b6744b9fd53df254aec2473fa3615dc",
-                    "notes":  "精簡保留 3 顆旗艦高分引擎（VoxCPM2 48k 96–97 分、藍鵲台灣 48k 96 分、媠聲台語 94 分），移除其餘 5 顆引擎並支援舊版設定自動安全遷移，同步更新共用官網下載中心。"
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.13.0/TTSTW_Setup_v2.13.0.exe",
+                    "version":  "2.13.0",
+                    "installer_sha256":  "94f70c1261e4b2f35680bf934341f77c2e61b6ca91181477190111eddee76d65",
+                    "notes":  "全面統一品牌與檔案名稱為 TTS TW（TTSTW.exe、TTSTW_Setup_v2.13.0.exe、Windows 檔案內容與工作管理員顯示 TTS TW、匯出字幕預設 tts_tw.srt、開機自啟項目與捷徑全面更名），並支援從舊版 TypelessVoice.exe 全自動無縫升級。"
                 }
 }
