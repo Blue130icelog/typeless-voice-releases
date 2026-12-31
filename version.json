@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2026-12-31T23:50:45.2386479+08:00",
+    "updated_at":  "2027-01-01T00:41:21.7829305+08:00",
     "windows":  {
                     "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.13.0/TTSTW_Setup_v2.13.0.exe",
-                    "version":  "2.13.0",
-                    "installer_sha256":  "94f70c1261e4b2f35680bf934341f77c2e61b6ca91181477190111eddee76d65",
-                    "notes":  "全面統一品牌與檔案名稱為 TTS TW（TTSTW.exe、TTSTW_Setup_v2.13.0.exe、Windows 檔案內容與工作管理員顯示 TTS TW、匯出字幕預設 tts_tw.srt、開機自啟項目與捷徑全面更名），並支援從舊版 TypelessVoice.exe 全自動無縫升級。"
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.14.0/TTSTW_Setup_v2.14.0.exe",
+                    "version":  "2.14.0",
+                    "installer_sha256":  "f997cf9d0a66bedd725436f36784d547be7064d0ca78c94a8cd67bea02913949",
+                    "notes":  "3 顆旗艦引擎品質全面突破 96–98 分：BlueMagpie 啟用 Combined 雙參考複製（97 分）、媠聲台語升級 40 步＋CFG 滑桿＋空氣感母帶並修正阿嬤／飯後食等台語詞庫與音節擇優（96 分，-66.5 dB 零底噪）、VoxCPM2 新增自錄參考音自動降噪與 14 組醫療／日常破音字校正並修復緊湊語速 p5 底噪誤判（97–98 分）。"
                 }
 }
