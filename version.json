@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2026-12-31T15:12:28.7551244+08:00",
+    "updated_at":  "2026-12-31T15:40:24.4866193+08:00",
     "windows":  {
-                    "download_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/tag/v2.9.3",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.9.3/TypelessVoice_Setup_v2.9.3.exe",
-                    "version":  "2.9.3",
-                    "installer_sha256":  "e1740428e842e08ee595bdfc78924d83ee52b15a63abc280cb2f1c401b44e522",
-                    "notes":  "TTS TW v2.9.3「我的聲音」醒目導引與互動教學更新：\n1. 【我的聲音即時導引列】語音合成工作室內常駐單行導引列，即時偵測目前是否正在使用你的自錄聲音（或提示尚未匯出錄音／尚在示範音模式），提供一鍵「立刻匯出並套用 / 一鍵套用我的聲音」。\n2. 【2px 翡翠綠框醒目標示】套用「我的聲音」時，系統自動把生效的 3 個下拉選單（模式、參考人聲、專屬 LoRA）亮起鮮明綠框，並把所有自錄聲紋加上「[我的聲音]」置頂顯示，絕不和示範音混淆。\n3. 【程式內 3 步驟互動教學】點擊「使用教學」即可查看即時完成度（● 已完成 / ○ 待完成）與沒錄台語的跨語種使用說明。\n4. 【個人錄音室直達按鈕】新增「立刻去工作室套用」，一鍵完成匯出與切換。"
+                    "download_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/tag/v2.10.0",
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.10.0/TypelessVoice_Setup_v2.10.0.exe",
+                    "version":  "2.10.0",
+                    "installer_sha256":  "f992e2968d7b212c5113254a46af47b04e7b6e4fb9d301dd9fb8e4fbf428dbb4",
+                    "notes":  "v2.10.0 語音品質與速度全面升級：風格設計多句鎖定同一講者、英文語音權重智慧斷句、逐句響度對齊與一致 Seed 消除段落跳動、Auto-QA 單位與數字正規化消除誤判提速 3-4 倍、移除引號括號微停頓並補齊台灣讀音（期間／血壓）與台語自然語速，以及直連原生 whisper-cli 貪婪多執行緒與常駐 faster-whisper 加速反聽品管。"
                 }
 }
