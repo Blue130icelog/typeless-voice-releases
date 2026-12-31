@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2026-12-31T14:51:37.5479951+08:00",
+    "updated_at":  "2026-12-31T14:57:15.5747050+08:00",
     "windows":  {
-                    "download_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/tag/v2.9.1",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.9.1/TypelessVoice_Setup_v2.9.1.exe",
-                    "version":  "2.9.1",
-                    "installer_sha256":  "d6630c7ed93109d40854e3999b921f3a6a48f9f6c8efe47a3adf94e0d4930c28",
-                    "notes":  "TTS TW v2.9.1 圖示全面綠化修復：\n1. 重建標準 Windows 7 尺寸多解析度翡翠綠 ICO（16/24/32/48/64/128/256 px，PNG 封裝，取代舊版單一 256 px BMP）。\n2. 設定 Windows 專屬 AppUserModelID (TTSTW.Emerald.v2) 與全域 app.setWindowIcon()，確保工作列、Alt+Tab、視窗標題列、彈跳視窗與系統匣全面顯示綠色球圖示。\n3. 安裝程式改用全新快取清除檔名 tts_tw_emerald.ico 指向安裝檔、桌面／開始功能表捷徑與已安裝應用程式圖示，並於安裝完成時呼叫 SHChangeNotify 立即刷新 Windows 圖示快取。"
+                    "download_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/tag/v2.9.2",
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.9.2/TypelessVoice_Setup_v2.9.2.exe",
+                    "version":  "2.9.2",
+                    "installer_sha256":  "657e5cf6216b3199c96929ef5c5fb12ed5b2a6cfbdff2932e45afcb7db315d0e",
+                    "notes":  "TTS TW v2.9.2 更新內容（含 v2.9.1 全套圖示修復）：\n1. 【VoxCPM2 LoRA 訓練自動補齊修復】啟動訓練前自動檢查並補齊缺漏套件（包含 tensorboardX、pyyaml、argbind、datasets、safetensors、soundfile、librosa），既有電腦（免重裝 VoxCPM2）升級後再按一次即可自動補裝並開始訓練；全新安裝亦內建 tensorboardX。\n2. 【訓練穩定度強化】隔離島嶼子行程環境變數（避免凍結母行程汙染）、YAML 路徑安全跳脫反斜線、啟用 expandable_segments 優化顯存配置，並精確區分 OOM 與一般錯誤訊息。\n3. 【翡翠綠圖示全面統一（承襲 v2.9.1）】7 尺寸多解析度 tts_tw_emerald.ico + Windows AppUserModelID + 全域 app.setWindowIcon + 安裝後 SHChangeNotify 刷新快取。"
                 }
 }
