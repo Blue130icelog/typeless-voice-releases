@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2026-12-31T13:20:51.4577804+08:00",
+    "updated_at":  "2026-12-31T13:33:18.0030288+08:00",
     "windows":  {
-                    "download_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/tag/v2.6.0",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.6.0/TypelessVoice_Setup_v2.6.0.exe",
-                    "version":  "2.6.0",
-                    "installer_sha256":  "2f0cf5d91c5ca77c928cb5650bce81ee91d8eec42741939f1ce0491c41dfa60b",
-                    "notes":  "修復 Windows 實機啟動閃退問題（nativeEvent 遞迴修正與 64 位元 Win32 呼叫安全強化，新增啟動崩潰日誌），並全新加入比照 Typeless TW 之 Google 帳號雲端同步（個人錄音室語料跨機無損合併、專屬 VoxCPM2 LoRA 斷點續傳同步、聲音複製庫與發音詞庫同步，支援選用 AES-256-GCM 端對端加密）。"
+                    "download_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/tag/v2.7.0",
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.7.0/TypelessVoice_Setup_v2.7.0.exe",
+                    "version":  "2.7.0",
+                    "installer_sha256":  "93fca7301a7249040992a319b55681b955bc459d246e0b84e55cf0a334790baa",
+                    "notes":  "正式更名為 TTS TW 並換上與 Typeless TW 懸浮球同源之翡翠森綠 3D 玻璃球圖示（#34D399 → #059669）；根治 Windows 安裝模型時因 AppData\\Roaming\\uv 掛接點引發之 os error 448 錯誤（改存 LocalAppData\\TTSTW\\uv、清除次版本掛接點、支援 python -m venv 與免 Git HTTPS 下載備援）。"
                 }
 }
