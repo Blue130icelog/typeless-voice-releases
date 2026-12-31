@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2026-12-31T13:41:15.0419356+08:00",
+    "updated_at":  "2026-12-31T14:06:44.0433372+08:00",
     "windows":  {
-                    "download_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/tag/v2.7.1",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.7.1/TypelessVoice_Setup_v2.7.1.exe",
-                    "version":  "2.7.1",
-                    "installer_sha256":  "0cbf0d46652f212a8ec4a632f87f637ff004b6ad69488585bbae1b3435a22901",
-                    "notes":  "徹底解決 Windows 安裝模型時之 os error 448 掛接點錯誤：將引擎安裝目錄自 AppData\\Roaming 移至 AppData\\Local\\TTSTW\\engines（仍自動相容舊路徑），改採純實體複製 python -m venv --copies 建置環境，並於 uv pip 遇掛接點限制時自動無縫切換標準 Python pip 繼續安裝。"
+                    "download_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/tag/v2.7.2",
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.7.2/TypelessVoice_Setup_v2.7.2.exe",
+                    "version":  "2.7.2",
+                    "installer_sha256":  "51789adcadff88951b6d8f9d03d1bd4f0a7be0bc22b2d8bd43a1d67b191b067b",
+                    "notes":  "1. 全自動免按鈕更新重啟（對齊 Typeless TW）：完整補齊檔案解鎖等待、taskkill 行程樹清理、Inno Setup 子程序追蹤、3 次靜默重試與自動乾淨重啟。\\n2. 修復 VoxCPM2 啟動失敗問題：清除凍結版 PyInstaller 環境變數／_internal PATH 污染、補上 VoxCPM/src 搜尋路徑、鎖定 transformers\u003c5、嚴格檢查 model.safetensors/audiovae.pth 完整性，並新增可複製錯誤詳情視窗與 worker_error.log 完整紀錄。"
                 }
 }
