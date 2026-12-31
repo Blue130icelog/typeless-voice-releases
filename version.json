@@ -1,0 +1,10 @@
+{
+    "updated_at":  "2026-12-31T13:02:49.0601041+08:00",
+    "windows":  {
+                    "download_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/tag/v2.5.0",
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.5.0/TypelessVoice_Setup_v2.5.0.exe",
+                    "version":  "2.5.0",
+                    "installer_sha256":  "f1151eff08a8b278048d07f3c1704c174287c5a36d94043c917f7370534b98e9",
+                    "notes":  "• 新增 Typeless TW 同款「檢查更新」按鈕（左側欄底部、系統匣右鍵選單與「引擎管家與系統設定」右上角）\n• 啟動 5 秒後與每 30 分鐘背景靜默輪詢，發現新版本自動跳出更新視窗與系統匣通知氣泡\n• 支援 HTTPS 串流下載、SHA-256 強制完整性校驗、靜默升級並保留全部設定／聲紋與錄音語料"
+                }
+}
