@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2026-12-31T13:02:49.0601041+08:00",
+    "updated_at":  "2026-12-31T13:20:51.4577804+08:00",
     "windows":  {
-                    "download_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/tag/v2.5.0",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.5.0/TypelessVoice_Setup_v2.5.0.exe",
-                    "version":  "2.5.0",
-                    "installer_sha256":  "f1151eff08a8b278048d07f3c1704c174287c5a36d94043c917f7370534b98e9",
-                    "notes":  "• 新增 Typeless TW 同款「檢查更新」按鈕（左側欄底部、系統匣右鍵選單與「引擎管家與系統設定」右上角）\n• 啟動 5 秒後與每 30 分鐘背景靜默輪詢，發現新版本自動跳出更新視窗與系統匣通知氣泡\n• 支援 HTTPS 串流下載、SHA-256 強制完整性校驗、靜默升級並保留全部設定／聲紋與錄音語料"
+                    "download_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/tag/v2.6.0",
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.6.0/TypelessVoice_Setup_v2.6.0.exe",
+                    "version":  "2.6.0",
+                    "installer_sha256":  "2f0cf5d91c5ca77c928cb5650bce81ee91d8eec42741939f1ce0491c41dfa60b",
+                    "notes":  "修復 Windows 實機啟動閃退問題（nativeEvent 遞迴修正與 64 位元 Win32 呼叫安全強化，新增啟動崩潰日誌），並全新加入比照 Typeless TW 之 Google 帳號雲端同步（個人錄音室語料跨機無損合併、專屬 VoxCPM2 LoRA 斷點續傳同步、聲音複製庫與發音詞庫同步，支援選用 AES-256-GCM 端對端加密）。"
                 }
 }
