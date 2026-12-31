@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2026-12-31T14:57:15.5747050+08:00",
+    "updated_at":  "2026-12-31T15:12:28.7551244+08:00",
     "windows":  {
-                    "download_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/tag/v2.9.2",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.9.2/TypelessVoice_Setup_v2.9.2.exe",
-                    "version":  "2.9.2",
-                    "installer_sha256":  "657e5cf6216b3199c96929ef5c5fb12ed5b2a6cfbdff2932e45afcb7db315d0e",
-                    "notes":  "TTS TW v2.9.2 更新內容（含 v2.9.1 全套圖示修復）：\n1. 【VoxCPM2 LoRA 訓練自動補齊修復】啟動訓練前自動檢查並補齊缺漏套件（包含 tensorboardX、pyyaml、argbind、datasets、safetensors、soundfile、librosa），既有電腦（免重裝 VoxCPM2）升級後再按一次即可自動補裝並開始訓練；全新安裝亦內建 tensorboardX。\n2. 【訓練穩定度強化】隔離島嶼子行程環境變數（避免凍結母行程汙染）、YAML 路徑安全跳脫反斜線、啟用 expandable_segments 優化顯存配置，並精確區分 OOM 與一般錯誤訊息。\n3. 【翡翠綠圖示全面統一（承襲 v2.9.1）】7 尺寸多解析度 tts_tw_emerald.ico + Windows AppUserModelID + 全域 app.setWindowIcon + 安裝後 SHChangeNotify 刷新快取。"
+                    "download_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/tag/v2.9.3",
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.9.3/TypelessVoice_Setup_v2.9.3.exe",
+                    "version":  "2.9.3",
+                    "installer_sha256":  "e1740428e842e08ee595bdfc78924d83ee52b15a63abc280cb2f1c401b44e522",
+                    "notes":  "TTS TW v2.9.3「我的聲音」醒目導引與互動教學更新：\n1. 【我的聲音即時導引列】語音合成工作室內常駐單行導引列，即時偵測目前是否正在使用你的自錄聲音（或提示尚未匯出錄音／尚在示範音模式），提供一鍵「立刻匯出並套用 / 一鍵套用我的聲音」。\n2. 【2px 翡翠綠框醒目標示】套用「我的聲音」時，系統自動把生效的 3 個下拉選單（模式、參考人聲、專屬 LoRA）亮起鮮明綠框，並把所有自錄聲紋加上「[我的聲音]」置頂顯示，絕不和示範音混淆。\n3. 【程式內 3 步驟互動教學】點擊「使用教學」即可查看即時完成度（● 已完成 / ○ 待完成）與沒錄台語的跨語種使用說明。\n4. 【個人錄音室直達按鈕】新增「立刻去工作室套用」，一鍵完成匯出與切換。"
                 }
 }
