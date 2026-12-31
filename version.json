@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2026-12-31T13:33:18.0030288+08:00",
+    "updated_at":  "2026-12-31T13:41:15.0419356+08:00",
     "windows":  {
-                    "download_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/tag/v2.7.0",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.7.0/TypelessVoice_Setup_v2.7.0.exe",
-                    "version":  "2.7.0",
-                    "installer_sha256":  "93fca7301a7249040992a319b55681b955bc459d246e0b84e55cf0a334790baa",
-                    "notes":  "正式更名為 TTS TW 並換上與 Typeless TW 懸浮球同源之翡翠森綠 3D 玻璃球圖示（#34D399 → #059669）；根治 Windows 安裝模型時因 AppData\\Roaming\\uv 掛接點引發之 os error 448 錯誤（改存 LocalAppData\\TTSTW\\uv、清除次版本掛接點、支援 python -m venv 與免 Git HTTPS 下載備援）。"
+                    "download_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/tag/v2.7.1",
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.7.1/TypelessVoice_Setup_v2.7.1.exe",
+                    "version":  "2.7.1",
+                    "installer_sha256":  "0cbf0d46652f212a8ec4a632f87f637ff004b6ad69488585bbae1b3435a22901",
+                    "notes":  "徹底解決 Windows 安裝模型時之 os error 448 掛接點錯誤：將引擎安裝目錄自 AppData\\Roaming 移至 AppData\\Local\\TTSTW\\engines（仍自動相容舊路徑），改採純實體複製 python -m venv --copies 建置環境，並於 uv pip 遇掛接點限制時自動無縫切換標準 Python pip 繼續安裝。"
                 }
 }
