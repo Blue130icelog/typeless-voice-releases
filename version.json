@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2026-12-31T21:24:26.5207137+08:00",
+    "updated_at":  "2026-12-31T23:14:22.5683326+08:00",
     "windows":  {
                     "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.11.1/TypelessVoice_Setup_v2.11.1.exe",
-                    "version":  "2.11.1",
-                    "installer_sha256":  "1340a3065aa4372dc66819aa77c2812b321679d50b3eb0639b9c568c4e5da580",
-                    "notes":  "支援 --background 靜默背景啟動模式，配合 Typeless TW v2.68.1 自動喚醒聯動不搶前景視窗焦點。"
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.12.0/TypelessVoice_Setup_v2.12.0.exe",
+                    "version":  "2.12.0",
+                    "installer_sha256":  "7eb05730a35f1cbb8765d68b8e608b356b6744b9fd53df254aec2473fa3615dc",
+                    "notes":  "精簡保留 3 顆旗艦高分引擎（VoxCPM2 48k 96–97 分、藍鵲台灣 48k 96 分、媠聲台語 94 分），移除其餘 5 顆引擎並支援舊版設定自動安全遷移，同步更新共用官網下載中心。"
                 }
 }
