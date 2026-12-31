@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2026-12-31T15:40:24.4866193+08:00",
+    "updated_at":  "2026-12-31T15:44:47.5932632+08:00",
     "windows":  {
-                    "download_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/tag/v2.10.0",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.10.0/TypelessVoice_Setup_v2.10.0.exe",
-                    "version":  "2.10.0",
-                    "installer_sha256":  "f992e2968d7b212c5113254a46af47b04e7b6e4fb9d301dd9fb8e4fbf428dbb4",
-                    "notes":  "v2.10.0 語音品質與速度全面升級：風格設計多句鎖定同一講者、英文語音權重智慧斷句、逐句響度對齊與一致 Seed 消除段落跳動、Auto-QA 單位與數字正規化消除誤判提速 3-4 倍、移除引號括號微停頓並補齊台灣讀音（期間／血壓）與台語自然語速，以及直連原生 whisper-cli 貪婪多執行緒與常駐 faster-whisper 加速反聽品管。"
+                    "download_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/tag/v2.10.1",
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.10.1/TypelessVoice_Setup_v2.10.1.exe",
+                    "version":  "2.10.1",
+                    "installer_sha256":  "e30a74fad4e42ab476afa854c8c0fec5f33ccf0c39d4208c5de3a234081d400c",
+                    "notes":  "移除個人錄音室與專屬 LoRA 訓練中的所有台語提詞與選項，全面改為純國語及中英夾雜訓練語料。"
                 }
 }
