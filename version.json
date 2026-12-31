@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2026-12-31T15:44:47.5932632+08:00",
+    "updated_at":  "2026-12-31T16:18:12.4812822+08:00",
     "windows":  {
-                    "download_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/tag/v2.10.1",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.10.1/TypelessVoice_Setup_v2.10.1.exe",
-                    "version":  "2.10.1",
-                    "installer_sha256":  "e30a74fad4e42ab476afa854c8c0fec5f33ccf0c39d4208c5de3a234081d400c",
-                    "notes":  "移除個人錄音室與專屬 LoRA 訓練中的所有台語提詞與選項，全面改為純國語及中英夾雜訓練語料。"
+                    "download_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/tag/v2.11.0",
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.11.0/TypelessVoice_Setup_v2.11.0.exe",
+                    "version":  "2.11.0",
+                    "installer_sha256":  "99ee25e5296071af0db57cdee58f0fbbf602dd0b61538022cbada2609a278940",
+                    "notes":  "v2.11.0 語音精修與 Typeless TW 深度聯動：修正藍鵲連續英文縮寫與 JSON 讀音、補齊血糖／出血等台灣醫療破音詞、強化 IndexTTS-2.5 降噪與片頭長靜音修剪、同音字感知 CER 減少無效重抽；新增 DPAPI 加密本機安全迴環 API（供 Typeless TW 免費離線語音補丁、口譯備援與提詞送配音），並支援一鍵從 Typeless TW 匯入乾淨日常錄音與發音詞庫。"
                 }
 }
