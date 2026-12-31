@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2026-12-31T14:40:37.2763166+08:00",
+    "updated_at":  "2026-12-31T14:51:37.5479951+08:00",
     "windows":  {
-                    "download_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/tag/v2.9.0",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.9.0/TypelessVoice_Setup_v2.9.0.exe",
-                    "version":  "2.9.0",
-                    "installer_sha256":  "4817d4504b43b4e85e36d04ef5cdc2d175132b424873961934d272dd033b8d70",
-                    "notes":  "TTS TW v2.9.0 重大升級（畫質／音質／防錯詞一次到位）：\n1. 【即時 GPU 狀態膠囊與進度標示】語音合成工作室右上角常駐顯示「GPU 就緒 / ⚡ GPU 加速中 · RTX 4090·TF32｜VRAM · 使用率%」或「⚠ CPU 模式（未啟用顯卡）」，合成中每句進度也即時標註 GPU/CPU。\n2. 【保留 Windows 工作列】預設關閉「關閉視窗縮小至系統匣」（config v7 自動遷移），最小化與預設操作皆保留於 Windows 工作列。\n3. 【講話去雜訊與爆裂偵測】母帶與參考音處理升級 FFmpeg afftdn 透明 FFT 降噪與更精準 adeclick 去喀嗒；Auto-QA 新增底噪／高頻爆裂雜訊自動攔截重抽（含台語擇優）。\n4. 【零錯詞 Auto-QA 守門員＋一鍵安裝離線品管】結合 pypinyin (MIT) 同音判斷將容錯收緊至零實詞錯字（CER 3%），預設重抽上限提升至 3 次並微調 CFG；缺 whisper-cli 時顯示提示並支援一鍵安裝離線 Breeze-ASR-25 (faster-whisper, Apache-2.0)。\n5. 【紅綠字聽寫差異比對＋單句重抽工作台】合成後自動以綠字／紅字標出同音通過與錯詞／漏字／多字，支援單句試聽、單句重抽（無縫重拼，其餘句不動）與「＋修詞入庫」永久修正。\n6. 【大幅擴充台灣標準／婦產科醫療詞庫＋破音字消歧＋自然氣口切句】新增著床、妊娠、血壓、分泌、微創、氛圍、壓軸與醫療單位展開（mmHg/mg/dL/mL）及 HPV/NIPT 等縮寫保護；最佳化單句切分長度為 60–100 字降低長句跳詞。"
+                    "download_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/tag/v2.9.1",
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.9.1/TypelessVoice_Setup_v2.9.1.exe",
+                    "version":  "2.9.1",
+                    "installer_sha256":  "d6630c7ed93109d40854e3999b921f3a6a48f9f6c8efe47a3adf94e0d4930c28",
+                    "notes":  "TTS TW v2.9.1 圖示全面綠化修復：\n1. 重建標準 Windows 7 尺寸多解析度翡翠綠 ICO（16/24/32/48/64/128/256 px，PNG 封裝，取代舊版單一 256 px BMP）。\n2. 設定 Windows 專屬 AppUserModelID (TTSTW.Emerald.v2) 與全域 app.setWindowIcon()，確保工作列、Alt+Tab、視窗標題列、彈跳視窗與系統匣全面顯示綠色球圖示。\n3. 安裝程式改用全新快取清除檔名 tts_tw_emerald.ico 指向安裝檔、桌面／開始功能表捷徑與已安裝應用程式圖示，並於安裝完成時呼叫 SHChangeNotify 立即刷新 Windows 圖示快取。"
                 }
 }
