@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2026-12-31T16:18:12.4812822+08:00",
+    "updated_at":  "2026-12-31T21:24:26.5207137+08:00",
     "windows":  {
-                    "download_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/tag/v2.11.0",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.11.0/TypelessVoice_Setup_v2.11.0.exe",
-                    "version":  "2.11.0",
-                    "installer_sha256":  "99ee25e5296071af0db57cdee58f0fbbf602dd0b61538022cbada2609a278940",
-                    "notes":  "v2.11.0 語音精修與 Typeless TW 深度聯動：修正藍鵲連續英文縮寫與 JSON 讀音、補齊血糖／出血等台灣醫療破音詞、強化 IndexTTS-2.5 降噪與片頭長靜音修剪、同音字感知 CER 減少無效重抽；新增 DPAPI 加密本機安全迴環 API（供 Typeless TW 免費離線語音補丁、口譯備援與提詞送配音），並支援一鍵從 Typeless TW 匯入乾淨日常錄音與發音詞庫。"
+                    "download_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/tag/v2.11.1",
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.11.1/TypelessVoice_Setup_v2.11.1.exe",
+                    "version":  "2.11.1",
+                    "installer_sha256":  "1340a3065aa4372dc66819aa77c2812b321679d50b3eb0639b9c568c4e5da580",
+                    "notes":  "支援 --background 靜默背景啟動模式，配合 Typeless TW v2.68.1 自動喚醒聯動不搶前景視窗焦點。"
                 }
 }
