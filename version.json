@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2026-12-31T14:06:44.0433372+08:00",
+    "updated_at":  "2026-12-31T14:20:47.5058877+08:00",
     "windows":  {
-                    "download_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/tag/v2.7.2",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.7.2/TypelessVoice_Setup_v2.7.2.exe",
-                    "version":  "2.7.2",
-                    "installer_sha256":  "51789adcadff88951b6d8f9d03d1bd4f0a7be0bc22b2d8bd43a1d67b191b067b",
-                    "notes":  "1. 全自動免按鈕更新重啟（對齊 Typeless TW）：完整補齊檔案解鎖等待、taskkill 行程樹清理、Inno Setup 子程序追蹤、3 次靜默重試與自動乾淨重啟。\\n2. 修復 VoxCPM2 啟動失敗問題：清除凍結版 PyInstaller 環境變數／_internal PATH 污染、補上 VoxCPM/src 搜尋路徑、鎖定 transformers\u003c5、嚴格檢查 model.safetensors/audiovae.pth 完整性，並新增可複製錯誤詳情視窗與 worker_error.log 完整紀錄。"
+                    "download_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/tag/v2.8.0",
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.8.0/TypelessVoice_Setup_v2.8.0.exe",
+                    "version":  "2.8.0",
+                    "installer_sha256":  "e55014f1cf8ffd3dcdae605035178d791c903499ee08eebcd3df8b02ba3ba893",
+                    "notes":  "TTS TW v2.8.0 顯卡極速強化與即時加速監控更新：\n1. 全 7 顆 PyTorch GPU 引擎啟用 Tensor Core TF32（matmul + cuDNN）、cuDNN Benchmark 與 SDPA Flash/Mem-Efficient Attention，徹底解放 RTX 4090 / 3080 推理算力。\n2. 安裝引擎時自動偵測本機 NVIDIA 驅動最高支援之 CUDA 版本（同時相容舊版 CUDA Version 與新版 6xx CUDA UMD Version），自動選配 cu128 / cu126 / cu124 / cu121 / cu118，避免舊驅動靜默退回 CPU。\n3. 工作室狀態列與引擎管家卡片新增即時「⚡ GPU 加速中（TF32）」與「⚠ CPU 模式（未吃顯卡）」狀態標示與提示，一眼確認顯卡效能完全啟動。"
                 }
 }
