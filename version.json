@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2027-01-01T14:40:46.5465697+08:00",
+    "updated_at":  "2027-01-01T16:08:57.4721947+08:00",
     "windows":  {
                     "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.23.2/TTSTW_Setup_v2.23.2.exe",
-                    "version":  "2.23.2",
-                    "installer_sha256":  "0b8034b8aa763c1c4ea4ba647e112139e768228e0f272a2c4598bb6c1876e12b",
-                    "notes":  "v2.23.2 修正 Fish Audio S3 Pro 雲端 API 傳送本機參考音時回報 400 (Reference Audio is not valid)：改用官方 application/msgpack 二進位序列化並自動將參考音標準化為 16-bit PCM WAV（上限 28 秒），確保使用內建台灣女聲或個人自錄聲紋皆可穩定合成。"
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.24.0/TTSTW_Setup_v2.24.0.exe",
+                    "version":  "2.24.0",
+                    "installer_sha256":  "be5fd15ed147bd80faaa6d8b325c9be2f9b74dfcee55673285f22ec77973d32a",
+                    "notes":  "v2.24.0 新增「一鍵匯出 MP4 衛教影片」：免開達文西，直接從語音合成工作室或多段腳本工作台的播放器點「匯出 MP4」，支援 9:16 直式短影音／16:9 橫式／1:1 方形、3 款質感衛教漸層卡／多張圖片投影片輪播／B-roll 背景影片、自動繁體中文大字字幕燒錄（支援精準 .srt 或自動比例切句）、即時動態聲波與背景輕音樂自動壓低混音。"
                 }
 }
