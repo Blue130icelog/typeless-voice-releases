@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2027-01-01T01:19:31.8549601+08:00",
+    "updated_at":  "2027-01-01T08:01:14.6716905+08:00",
     "windows":  {
                     "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.15.0/TTSTW_Setup_v2.15.0.exe",
-                    "version":  "2.15.0",
-                    "installer_sha256":  "885a387afdff1aef52ff2caf1d15f6ea025387400cea3537ee7af2c87dd4fc7b",
-                    "notes":  "9 組跨領域極限語料實測調校（3 顆旗艦達 97–98 分）：新增台灣數字符號正規化（修正 NT$ 3,500、120/80 mmHg 誤讀成分數、37.5°C/38.5℃ 攝氏度、範圍與時間）、藍鵲台灣句尾啦/喔尾音柔化（中英 Podcast CER 0.00%、衛教 CER 6.64%→1.39%）、修正 Auto-QA 英文 Dr./OB-GYN/% 假性誤判，以及補完 12 項媠聲台語診間／日常口語詞庫（腹肚疼、頭眩、拍針、較濟歇睏、lóng ài、毋免煩惱、較細膩、感覺、âu-lîng thiànn 等）。"
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.16.0/TTSTW_Setup_v2.16.0.exe",
+                    "version":  "2.16.0",
+                    "installer_sha256":  "a64b1bbfcbef8b31053078add1bde6e8d8b05f29d4807931a83f083edd26d29f",
+                    "notes":  "個人錄音室升級 70 句黃金多樣性語料庫（補齊疑問句、完整英文、短句過場、長句換氣與數字醫療，全國／英不含台語）、新增錄音多樣性覆蓋進度條與一鍵跳至最缺分類，並支援 VoxCPM2 LoRA 依語料句數自動配適訓練步數（200–600 步）。"
                 }
 }
