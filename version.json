@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2027-01-01T20:15:06.8360942+08:00",
+    "updated_at":  "2027-01-01T20:30:48.2558666+08:00",
     "windows":  {
                     "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.30.0/TTSTW_Setup_v2.30.0.exe",
-                    "version":  "2.30.0",
-                    "installer_sha256":  "0451842288bb52c6b2c08804930582e28611d7af83dd398581d7333cb0898a42",
-                    "notes":  "v2.30.0（Milestone 2 穩定度與新手體驗衝刺）：新增企業級黑盒子診斷環（Diagnostics Ring）＋執行緒崩潰掛載＋一鍵匯出去識別化診斷包（強制遮蔽 API Key 與使用者路徑）；設定頁新增 6 項即時環境健康健檢；新增首次啟動「30 秒硬體智慧導引精靈」（自動偵測顯卡 VRAM，無獨顯筆電免踩數 GB 下載坑）；補齊中文路徑／無獨顯／低磁碟極端環境自動化測試矩陣，並啟用免費 GitHub Actions Linux CI。"
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.31.0/TTSTW_Setup_v2.31.0.exe",
+                    "version":  "2.31.0",
+                    "installer_sha256":  "bedb8eabe43e126aa8d7d3df8e3b65cfbc05650664f9ef9c2645489441a70f6f",
+                    "notes":  "v2.31.0（Milestone 3 跨裝置與跨平台衝刺）：新增「區網手機／iPad／Mac 伴侶遙控頁」（預設關閉、segno 離線 QR Code＋6 位數配對碼保護、全程純區網直連，可於手機輸入腳本合成並一鍵下載 9:16／16:9 衛教 MP4 直接發 Reels／Shorts）；新增 macOS Apple Silicon 跨平台相容層與免費按需 .dmg 自動建置工作流。"
                 }
 }
