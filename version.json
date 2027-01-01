@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2027-01-01T23:54:35.5894394+08:00",
+    "updated_at":  "2027-01-02T00:29:41.7956177+08:00",
     "windows":  {
                     "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.33.1/TTSTW_Setup_v2.33.1.exe",
-                    "version":  "2.33.1",
-                    "installer_sha256":  "b2744a26f1fb7ce4de1742eecf3f9e22faa96664f51ccceebf8cb4662003e364",
-                    "notes":  "v2.33.1 系統匣常駐修復：1) 預設開啟「關閉視窗 (X) 時縮小至系統匣」（對齊 Typeless TW 常駐體驗，舊版設定自動升級開啟）；2) 將系統匣開關升格至「常用設定」一目了然；3) 支援背景靜默常駐喚醒，氣泡提示每工作階段僅顯示一次；4) 修正關閉系統匣選項時的乾淨退出流程。"
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.33.2/TTSTW_Setup_v2.33.2.exe",
+                    "version":  "2.33.2",
+                    "installer_sha256":  "1fd68e32db54c8772f56b56ae6547d4c01677bbd3dd9a59cf1845c3177126eeb",
+                    "notes":  "修正：1) 修復從 Typeless TW 匯入 VoiceVault 錄音時因 rec_ 檔名前綴不符找不到音檔之問題；2) 支援解密 DPAPI history.json 還原完整逐字稿與 \u003e25 秒長錄音自動停頓切段；3) 新增匯入入口 6 項聲學品質濾網（擋掉過短、過小聲、爆音截幅、底噪偏高、雜訊與低 DNSMOS）；4) 修正情緒標籤對應並加上即時待匯入句數徽章與系統匣喚醒提醒；5) 升級 64 位元安全私有 WinDLL DPAPI 呼叫。"
                 }
 }
