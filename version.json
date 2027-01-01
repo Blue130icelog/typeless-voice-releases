@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2027-01-01T20:30:48.2558666+08:00",
+    "updated_at":  "2027-01-01T22:32:32.4455674+08:00",
     "windows":  {
                     "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.31.0/TTSTW_Setup_v2.31.0.exe",
-                    "version":  "2.31.0",
-                    "installer_sha256":  "bedb8eabe43e126aa8d7d3df8e3b65cfbc05650664f9ef9c2645489441a70f6f",
-                    "notes":  "v2.31.0（Milestone 3 跨裝置與跨平台衝刺）：新增「區網手機／iPad／Mac 伴侶遙控頁」（預設關閉、segno 離線 QR Code＋6 位數配對碼保護、全程純區網直連，可於手機輸入腳本合成並一鍵下載 9:16／16:9 衛教 MP4 直接發 Reels／Shorts）；新增 macOS Apple Silicon 跨平台相容層與免費按需 .dmg 自動建置工作流。"
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.32.0/TTSTW_Setup_v2.32.0.exe",
+                    "version":  "2.32.0",
+                    "installer_sha256":  "78dd8646db141568f056767ecb7cbc954bee14b39ed5a168b598d4817d6f0d3f",
+                    "notes":  "v2.32.0 新手體驗與細節打磨更新：1) 全介面零缺字豆腐塊清除並納入自動化守衛；2) 語音合成工作室新增預設極簡模式／專家模式一鍵切換，首屏直達輸入與合成匯出；3) 30 秒新手導引升級一站式設定（免顯卡模式內建 Fish Audio 金鑰儲存與即時連線測試）；4) 區網手機／Mac 伴侶新增 /api/pair 防暴力試碼（連錯 5 次鎖定 60 秒）；5) 共用下載官網新增 macOS Apple Silicon (.dmg) 一鍵下載按鈕；6) 核心 UI 模組結構瘦身。"
                 }
 }
