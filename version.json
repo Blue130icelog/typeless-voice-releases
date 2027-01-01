@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2027-01-01T22:32:32.4455674+08:00",
+    "updated_at":  "2027-01-01T23:39:22.3860891+08:00",
     "windows":  {
                     "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.32.0/TTSTW_Setup_v2.32.0.exe",
-                    "version":  "2.32.0",
-                    "installer_sha256":  "78dd8646db141568f056767ecb7cbc954bee14b39ed5a168b598d4817d6f0d3f",
-                    "notes":  "v2.32.0 新手體驗與細節打磨更新：1) 全介面零缺字豆腐塊清除並納入自動化守衛；2) 語音合成工作室新增預設極簡模式／專家模式一鍵切換，首屏直達輸入與合成匯出；3) 30 秒新手導引升級一站式設定（免顯卡模式內建 Fish Audio 金鑰儲存與即時連線測試）；4) 區網手機／Mac 伴侶新增 /api/pair 防暴力試碼（連錯 5 次鎖定 60 秒）；5) 共用下載官網新增 macOS Apple Silicon (.dmg) 一鍵下載按鈕；6) 核心 UI 模組結構瘦身。"
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.33.0/TTSTW_Setup_v2.33.0.exe",
+                    "version":  "2.33.0",
+                    "installer_sha256":  "7b8c8f3cfa661aaf15c24028139836e534d6100be6223034583cd9db41c34706",
+                    "notes":  "v2.33.0 與 Typeless TW 完全體雙向聯動更新：1) 安全共用日誌互通 Fish Audio 金鑰、Google 登入與同詞雙面鏡專有名詞詞庫（含公用機同步抹除）；2) 播放器與歷史紀錄新增一鍵「送精剪」直入 Typeless TW AI 剪片；3) MP4 匯出支援同步產出同風格高解析度 9:16／16:9 封面圖 (.jpg) 並跨平台共用字型；4) VoiceVault 智慧情緒分類與增量提醒；5) 本機橋接升級 v2 支援雲端容錯、商用授權過濾與防爆顯存護欄。"
                 }
 }
