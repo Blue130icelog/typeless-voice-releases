@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2027-01-01T19:28:07.8868213+08:00",
+    "updated_at":  "2027-01-01T20:15:06.8360942+08:00",
     "windows":  {
                     "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.29.0/TTSTW_Setup_v2.29.0.exe",
-                    "version":  "2.29.0",
-                    "installer_sha256":  "f2d77b389cbd4479c0ce390b80aa754d6429d339b95831db750bc78f5363b2f7",
-                    "notes":  "v2.29.0（Milestone 1 品質衝刺）：新增「雙出 9:16＋16:9」一鍵同步產出 Reels 與 YouTube 雙版 MP4（共用單次 ASR 對嘴）；新增「章節換場」四組同色系三幕自動平滑轉場（支援句讀對齊與 [場景:xxx] 標記）；新增雲端 API 異常時無縫自動降級至本機已裝旗艦引擎容錯備援；新增「A/B 雙引擎盲測對比」視窗並支援隱藏名稱試聽與一鍵採用。"
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.30.0/TTSTW_Setup_v2.30.0.exe",
+                    "version":  "2.30.0",
+                    "installer_sha256":  "0451842288bb52c6b2c08804930582e28611d7af83dd398581d7333cb0898a42",
+                    "notes":  "v2.30.0（Milestone 2 穩定度與新手體驗衝刺）：新增企業級黑盒子診斷環（Diagnostics Ring）＋執行緒崩潰掛載＋一鍵匯出去識別化診斷包（強制遮蔽 API Key 與使用者路徑）；設定頁新增 6 項即時環境健康健檢；新增首次啟動「30 秒硬體智慧導引精靈」（自動偵測顯卡 VRAM，無獨顯筆電免踩數 GB 下載坑）；補齊中文路徑／無獨顯／低磁碟極端環境自動化測試矩陣，並啟用免費 GitHub Actions Linux CI。"
                 }
 }
