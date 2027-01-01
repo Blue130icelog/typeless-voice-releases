@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2027-01-01T18:35:52.2793450+08:00",
+    "updated_at":  "2027-01-01T18:56:17.6365639+08:00",
     "windows":  {
                     "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.27.0/TTSTW_Setup_v2.27.0.exe",
-                    "version":  "2.27.0",
-                    "installer_sha256":  "7c46b03a6040b9de08e0499c6c4b6654365b77278e63712d6548822a287d6d44",
-                    "notes":  "路線 A 實景電影質感大改版：離線內建 5 套原創雜誌級攝影與手繪水彩場景（晨光診間、植栽日光影、手繪水彩棉紙、深夜檯燈書房、晨曦海面），搭配 Ken Burns 呼吸推拉、電影光學上下雙向漸層暗角、片頭大標無重疊柔退為紀錄片刊頭、Apple 中央動態歌詞模式、盤古之白與安全語意換行、單字重台灣字型零假粗體、-14 LUFS 廣播響度與 RTX NVENC 加速。"
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.28.0/TTSTW_Setup_v2.28.0.exe",
+                    "version":  "2.28.0",
+                    "installer_sha256":  "30ad1ca27a544c53084b83ea6a04497a99d9121f7cfad8b84b4cbb5704b6037f",
+                    "notes":  "v2.28.0 旗艦雙比例實景衛教影片升級：離線內建擴充至 10 套原創可商用實景攝影／手繪水彩場景，並全面附帶專屬 9:16 直式與 16:9 橫式寬銀幕原圖（共 20 張）；新增原生 16:9 寬銀幕電影光學暗角、下緣字幕安全高度與寬銀幕動態歌詞排版；5x2 場景網格選擇器與深色模式開關文字修復；全數經直式與橫式實片雙向審片驗證。"
                 }
 }
