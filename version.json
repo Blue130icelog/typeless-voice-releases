@@ -1,12 +1,12 @@
 {
-    "updated_at":  "2027-01-02T06:48:38.5756134+08:00",
+    "updated_at":  "2027-01-02T07:35:49.6877859+08:00",
     "android":  {
-                    "version":  "1.0.0",
-                    "notes":  "首發 TTS TW Android v1.0.0：三層智慧引擎（雲端個人聲紋／家中 RTX 3080 區網接力／離線台灣女聲 WASM）、內建 20 張雙規格雜誌實景與粉圓字型硬體直出 9:16＋16:9 MP4，並與同簽章 Typeless TW Android 安全連動。",
+                    "version":  "1.1.0",
+                    "notes":  "全新 3D 翡翠極光玻璃球 Icon（對齊 Windows 版）、新增獨立「雲端」分頁支援 Google 帳號登入與加密同步，並全面重構 UX/UI 對標 Typeless TW Android。",
                     "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-                    "direct_apk_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/android-v1.0.0/TTSTW_Android_v1.0.0.apk",
-                    "apk_sha256":  "76002249743de0d94af077e0267f8fea215773d154f77bbc6597e4f0728b4cec",
-                    "apk_size":  17136774
+                    "direct_apk_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/android-v1.1.0/TTSTW_Android_v1.1.0.apk",
+                    "apk_sha256":  "bd14208cc5fe20cd8e9c8268fe0bc424484a9c58f3958d3b121cd9c8bec090fe",
+                    "apk_size":  17148335
                 },
     "windows":  {
                     "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
