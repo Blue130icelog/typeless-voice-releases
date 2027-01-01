@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2027-01-01T16:08:57.4721947+08:00",
+    "updated_at":  "2027-01-01T16:21:19.1832346+08:00",
     "windows":  {
                     "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.24.0/TTSTW_Setup_v2.24.0.exe",
-                    "version":  "2.24.0",
-                    "installer_sha256":  "be5fd15ed147bd80faaa6d8b325c9be2f9b74dfcee55673285f22ec77973d32a",
-                    "notes":  "v2.24.0 新增「一鍵匯出 MP4 衛教影片」：免開達文西，直接從語音合成工作室或多段腳本工作台的播放器點「匯出 MP4」，支援 9:16 直式短影音／16:9 橫式／1:1 方形、3 款質感衛教漸層卡／多張圖片投影片輪播／B-roll 背景影片、自動繁體中文大字字幕燒錄（支援精準 .srt 或自動比例切句）、即時動態聲波與背景輕音樂自動壓低混音。"
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.25.0/TTSTW_Setup_v2.25.0.exe",
+                    "version":  "2.25.0",
+                    "installer_sha256":  "c3ca669366fa5c9b3931b735f429584c57cb8de54b07d02647b4a4ee0a269d1b",
+                    "notes":  "v2.25.0 一鍵匯出 MP4 殿堂雜誌級升級（全面對齊 Typeless TW 設計系統）：新增 5 套出版級建築模板（醫療雜誌專欄／美術館雙線金框／VisionOS 珍珠白／瑞士現代網格／電影寬銀幕）、4 套電影動態字幕（精品毛玻璃膠囊／雜誌金線／Apple Music 絲滑逐字／Netflix 電影極簡，自動掛載思源宋黑體與 120ms 微上浮進場）、主標題【重點詞】雙色高光、底部動態進度條、背景圖片／B-roll 電影暗幕與左側 1:1 即時畫框預覽。"
                 }
 }
