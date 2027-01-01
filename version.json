@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2027-01-01T12:43:20.8619908+08:00",
+    "updated_at":  "2027-01-01T13:10:43.7732058+08:00",
     "windows":  {
                     "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.21.0/TTSTW_Setup_v2.21.0.exe",
-                    "version":  "2.21.0",
-                    "installer_sha256":  "512856cf57cb6131cb31cd67d67f67ffb1e3ed1306bd4b43ab568671cd65f6b1",
-                    "notes":  "TTS TW v2.21.0：1) 徹底解決前兩版悶聲含滷蛋問題：禁止對原本已乾淨的 TTS 合成音重複套用 DPDFNet 神經降噪，並以廣播級清晰咬字母帶（-2.0 dB @ 250 Hz 去悶濁、+2.4 dB @ 3.2 kHz 子音清晰、+1.8 dB @ 7.5 kHz 空氣感）重製全部 4 組內建示範音與輸出鏈，2–6 kHz 咬字清晰度大幅回升 +6.4 至 +8.6 dB、全數零錯字 CER 0.0%；2) 預設全面關閉半途串流自動播放（v11 遷移同步生效），改為等全部句子合成完畢再一次完整順暢播放。"
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.22.0/TTSTW_Setup_v2.22.0.exe",
+                    "version":  "2.22.0",
+                    "installer_sha256":  "94b58e6449134ccf91ac22fe837e87a05500426a089feed03724eab291225dc3",
+                    "notes":  "TTS TW v2.22.0：1) 情緒轉折自動切句＋內建女聲同音色多情緒 48 kHz 參考庫（開朗／溫暖／關切），讓 VoxCPM2 與藍鵲台灣同一段講稿可自然完成『微笑開場 → 誠懇關切 → 溫柔安撫』真人級情緒轉折；2) 根除藍鵲台灣多餘『呢／吶』語助詞（Auto-QA 攔截＋中文句尾驚嘆號柔化）並加入不碰人聲之靜音柔順噪聲門（句間靜謐度 -44.5 dB → -66.3 dB）；3) 修復獨立環境缺少 PIL 呼叫舊版 ZipEnhancer 導致個人聲紋複製失敗問題，全面安全改由 48 kHz DPDFNet 抗冷氣＋清晰復原處理。"
                 }
 }
