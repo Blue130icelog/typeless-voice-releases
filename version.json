@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2027-01-01T08:38:54.1010746+08:00",
+    "updated_at":  "2027-01-01T09:03:10.9497857+08:00",
     "windows":  {
                     "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.17.1/TTSTW_Setup_v2.17.1.exe",
-                    "version":  "2.17.1",
-                    "installer_sha256":  "21172f68376d289a41ed31132b73d526bce758b4ddd8e43af64d1c6cbaf034d3",
-                    "notes":  "比照 Typeless TW 規範全面修正：修復語音合成工作室點擊模型文字無法切換引擎之命中區問題，並修正窄視窗與 125%/150% DPI 筆電螢幕所有分頁右側裁切，新增雙重自動化 UI 回歸守衛。"
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.18.0/TTSTW_Setup_v2.18.0.exe",
+                    "version":  "2.18.0",
+                    "installer_sha256":  "c478a6b94dabf92003182bc7ffe14588809f8ca2026e43cc1435faadd4aa65a5",
+                    "notes":  "v2.18.0 全面體驗與語氣大升級：(1) 預設恢復使用內建台灣女聲（保留我的聲音隨時切換）；(2) 語音合成工作室極簡化為白話一鍵語氣／語速膠囊＋比照 Typeless TW 之折疊進階參數區；(3) 全應用程式移植 Typeless TW 單層 12px 圓角下拉選單、左側獨立打勾欄、展開自動拓寬、滾輪防誤觸與左右對稱步進器；(4) 雙人 Podcast 升級為可控表情複製＋疑問上揚／驚喜感情緒導演＋自動掛載個人 LoRA（實機合成親耳試聽大幅消除平板機器人感）。"
                 }
 }
