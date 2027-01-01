@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2027-01-01T14:34:30.0613873+08:00",
+    "updated_at":  "2027-01-01T14:40:46.5465697+08:00",
     "windows":  {
                     "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.23.1/TTSTW_Setup_v2.23.1.exe",
-                    "version":  "2.23.1",
-                    "installer_sha256":  "398bd89e29ed594aeaf18331eaf6304a8f48fe960840093b7ce23c630deb4dd5",
-                    "notes":  "v2.23.1 雲端付費 API Key 安全 Google 雲端同步：比照 Typeless TW 5 層保護機制（Google Drive 隱藏 appDataFolder 隔離＋AES-256-GCM 雲端零明文信封加密＋本機 Windows DPAPI 硬體保護＋每供應商獨立時間戳與新機防洗空保護＋分享親友／公用機獨立開關隔離），並支援變更後自動背景同步。"
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.23.2/TTSTW_Setup_v2.23.2.exe",
+                    "version":  "2.23.2",
+                    "installer_sha256":  "0b8034b8aa763c1c4ea4ba647e112139e768228e0f272a2c4598bb6c1876e12b",
+                    "notes":  "v2.23.2 修正 Fish Audio S3 Pro 雲端 API 傳送本機參考音時回報 400 (Reference Audio is not valid)：改用官方 application/msgpack 二進位序列化並自動將參考音標準化為 16-bit PCM WAV（上限 28 秒），確保使用內建台灣女聲或個人自錄聲紋皆可穩定合成。"
                 }
 }
