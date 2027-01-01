@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2027-01-02T00:29:41.7956177+08:00",
+    "updated_at":  "2027-01-02T00:52:31.2135280+08:00",
     "windows":  {
                     "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.33.2/TTSTW_Setup_v2.33.2.exe",
-                    "version":  "2.33.2",
-                    "installer_sha256":  "1fd68e32db54c8772f56b56ae6547d4c01677bbd3dd9a59cf1845c3177126eeb",
-                    "notes":  "修正：1) 修復從 Typeless TW 匯入 VoiceVault 錄音時因 rec_ 檔名前綴不符找不到音檔之問題；2) 支援解密 DPAPI history.json 還原完整逐字稿與 \u003e25 秒長錄音自動停頓切段；3) 新增匯入入口 6 項聲學品質濾網（擋掉過短、過小聲、爆音截幅、底噪偏高、雜訊與低 DNSMOS）；4) 修正情緒標籤對應並加上即時待匯入句數徽章與系統匣喚醒提醒；5) 升級 64 位元安全私有 WinDLL DPAPI 呼叫。"
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.33.3/TTSTW_Setup_v2.33.3.exe",
+                    "version":  "2.33.3",
+                    "installer_sha256":  "d8c4bd3e7e88ae0b689b3c81e2ff2909a1e879a5bc0b8a36c36bcd743276ff2e",
+                    "notes":  "新增：1) Chrome 式無感背景自動靜默更新（預設開啟，設定頁可關閉）：發現新版自動於背景驗證 SHA-256 下載，趁未錄音／未合成／未播放閒置時靜默升級重啟，並安靜回到系統匣；2) 可寫目錄免 UAC 優先升級（第 1 次不帶 /ALLUSERS、不彈 UAC），失敗才自動提權重試；3) 發布腳本同步支援本機靜默升級。"
                 }
 }
