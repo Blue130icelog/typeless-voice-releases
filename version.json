@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2027-01-01T16:21:19.1832346+08:00",
+    "updated_at":  "2027-01-01T17:13:27.5691550+08:00",
     "windows":  {
                     "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.25.0/TTSTW_Setup_v2.25.0.exe",
-                    "version":  "2.25.0",
-                    "installer_sha256":  "c3ca669366fa5c9b3931b735f429584c57cb8de54b07d02647b4a4ee0a269d1b",
-                    "notes":  "v2.25.0 一鍵匯出 MP4 殿堂雜誌級升級（全面對齊 Typeless TW 設計系統）：新增 5 套出版級建築模板（醫療雜誌專欄／美術館雙線金框／VisionOS 珍珠白／瑞士現代網格／電影寬銀幕）、4 套電影動態字幕（精品毛玻璃膠囊／雜誌金線／Apple Music 絲滑逐字／Netflix 電影極簡，自動掛載思源宋黑體與 120ms 微上浮進場）、主標題【重點詞】雙色高光、底部動態進度條、背景圖片／B-roll 電影暗幕與左側 1:1 即時畫框預覽。"
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.26.0/TTSTW_Setup_v2.26.0.exe",
+                    "version":  "2.26.0",
+                    "installer_sha256":  "566508178cc11c4d560176b97795e31be798f06096c5fc647e648d5e19dba5f1",
+                    "notes":  "一鍵匯出 MP4 升級 95+ 世界頂級動態版：支援自由更換標題與字幕字體（5 套台灣免費可商用 SIL OFL 開源字型按需下載＋自訂 .ttf/.otf/.ttc 匯入）、三幕動效分鏡（Hook 片頭→自動重點知識卡→CTA 醫師名片卡）、Apple 級 32 頻段圓角阻尼頻譜、Ken Burns 呼吸縮放與圖片淡入淡出、Breeze-ASR 精準對嘴與醫療關鍵字香檳金跳色、IG/TikTok 社群安全區疊層預覽、-14 LUFS 平台響度、BGM 淡入淡出說話閃避、RTX NVENC 硬體加速與慣用偏好自動記憶。"
                 }
 }
