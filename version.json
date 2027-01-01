@@ -1,12 +1,5 @@
 {
-    "updated_at":  "2027-01-02T06:38:45.0231889+08:00",
-    "windows":  {
-                    "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.33.3/TTSTW_Setup_v2.33.3.exe",
-                    "version":  "2.33.3",
-                    "installer_sha256":  "d8c4bd3e7e88ae0b689b3c81e2ff2909a1e879a5bc0b8a36c36bcd743276ff2e",
-                    "notes":  "新增：1) Chrome 式無感背景自動靜默更新（預設開啟，設定頁可關閉）：發現新版自動於背景驗證 SHA-256 下載，趁未錄音／未合成／未播放閒置時靜默升級重啟，並安靜回到系統匣；2) 可寫目錄免 UAC 優先升級（第 1 次不帶 /ALLUSERS、不彈 UAC），失敗才自動提權重試；3) 發布腳本同步支援本機靜默升級。"
-                },
+    "updated_at":  "2027-01-02T06:48:38.5756134+08:00",
     "android":  {
                     "version":  "1.0.0",
                     "notes":  "首發 TTS TW Android v1.0.0：三層智慧引擎（雲端個人聲紋／家中 RTX 3080 區網接力／離線台灣女聲 WASM）、內建 20 張雙規格雜誌實景與粉圓字型硬體直出 9:16＋16:9 MP4，並與同簽章 Typeless TW Android 安全連動。",
@@ -14,5 +7,12 @@
                     "direct_apk_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/android-v1.0.0/TTSTW_Android_v1.0.0.apk",
                     "apk_sha256":  "76002249743de0d94af077e0267f8fea215773d154f77bbc6597e4f0728b4cec",
                     "apk_size":  17136774
+                },
+    "windows":  {
+                    "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.33.4/TTSTW_Setup_v2.33.4.exe",
+                    "version":  "2.33.4",
+                    "installer_sha256":  "9bceea46747641ff27e32783ba9056c76d6ad6990581172ac77728b23ce63a61",
+                    "notes":  "• 新增區網伴侶 UDP 自動探索回應服務（埠 18766），支援 TTS TW Android v1.0.0 自動尋回電腦 RTX 3080 最新 DHCP IP 算力接力。\n• 更新發版清單保留機制，同步支援 Windows、macOS Apple Silicon 與 Android 跨平台版本資訊。"
                 }
 }
