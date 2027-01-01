@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2027-01-01T18:56:17.6365639+08:00",
+    "updated_at":  "2027-01-01T19:28:07.8868213+08:00",
     "windows":  {
                     "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.28.0/TTSTW_Setup_v2.28.0.exe",
-                    "version":  "2.28.0",
-                    "installer_sha256":  "30ad1ca27a544c53084b83ea6a04497a99d9121f7cfad8b84b4cbb5704b6037f",
-                    "notes":  "v2.28.0 旗艦雙比例實景衛教影片升級：離線內建擴充至 10 套原創可商用實景攝影／手繪水彩場景，並全面附帶專屬 9:16 直式與 16:9 橫式寬銀幕原圖（共 20 張）；新增原生 16:9 寬銀幕電影光學暗角、下緣字幕安全高度與寬銀幕動態歌詞排版；5x2 場景網格選擇器與深色模式開關文字修復；全數經直式與橫式實片雙向審片驗證。"
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.29.0/TTSTW_Setup_v2.29.0.exe",
+                    "version":  "2.29.0",
+                    "installer_sha256":  "f2d77b389cbd4479c0ce390b80aa754d6429d339b95831db750bc78f5363b2f7",
+                    "notes":  "v2.29.0（Milestone 1 品質衝刺）：新增「雙出 9:16＋16:9」一鍵同步產出 Reels 與 YouTube 雙版 MP4（共用單次 ASR 對嘴）；新增「章節換場」四組同色系三幕自動平滑轉場（支援句讀對齊與 [場景:xxx] 標記）；新增雲端 API 異常時無縫自動降級至本機已裝旗艦引擎容錯備援；新增「A/B 雙引擎盲測對比」視窗並支援隱藏名稱試聽與一鍵採用。"
                 }
 }
