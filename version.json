@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2027-01-01T14:10:34.6850980+08:00",
+    "updated_at":  "2027-01-01T14:34:30.0613873+08:00",
     "windows":  {
                     "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.23.0/TTSTW_Setup_v2.23.0.exe",
-                    "version":  "2.23.0",
-                    "installer_sha256":  "11456be01336fba5a304f0416e8bc77160040865d9d7a87667b4010283d77a02",
-                    "notes":  "v2.23.0 頂級全引擎升級：新增 3 大雲端付費可商用 API（MiniMax Speech 2.8 HD、ElevenLabs v3/v2、Fish Audio S3 Pro，Windows DPAPI 硬體加密保存金鑰，免顯卡可安心發佈 IG/TikTok/Reels/FB），並新增 2 顆本機開源強勢引擎（Fun-CosyVoice 3.0 Apache-2.0 可商用實測 95.5 分＋Fish Audio S2-Pro 4B 實測 97.5 分含醒目限自用授權警示），全新雙列互斥引擎選擇器與完整實機 RTX 4090 驗收。"
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.23.1/TTSTW_Setup_v2.23.1.exe",
+                    "version":  "2.23.1",
+                    "installer_sha256":  "398bd89e29ed594aeaf18331eaf6304a8f48fe960840093b7ce23c630deb4dd5",
+                    "notes":  "v2.23.1 雲端付費 API Key 安全 Google 雲端同步：比照 Typeless TW 5 層保護機制（Google Drive 隱藏 appDataFolder 隔離＋AES-256-GCM 雲端零明文信封加密＋本機 Windows DPAPI 硬體保護＋每供應商獨立時間戳與新機防洗空保護＋分享親友／公用機獨立開關隔離），並支援變更後自動背景同步。"
                 }
 }
