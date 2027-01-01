@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2027-01-01T13:10:43.7732058+08:00",
+    "updated_at":  "2027-01-01T14:10:34.6850980+08:00",
     "windows":  {
                     "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.22.0/TTSTW_Setup_v2.22.0.exe",
-                    "version":  "2.22.0",
-                    "installer_sha256":  "94b58e6449134ccf91ac22fe837e87a05500426a089feed03724eab291225dc3",
-                    "notes":  "TTS TW v2.22.0：1) 情緒轉折自動切句＋內建女聲同音色多情緒 48 kHz 參考庫（開朗／溫暖／關切），讓 VoxCPM2 與藍鵲台灣同一段講稿可自然完成『微笑開場 → 誠懇關切 → 溫柔安撫』真人級情緒轉折；2) 根除藍鵲台灣多餘『呢／吶』語助詞（Auto-QA 攔截＋中文句尾驚嘆號柔化）並加入不碰人聲之靜音柔順噪聲門（句間靜謐度 -44.5 dB → -66.3 dB）；3) 修復獨立環境缺少 PIL 呼叫舊版 ZipEnhancer 導致個人聲紋複製失敗問題，全面安全改由 48 kHz DPDFNet 抗冷氣＋清晰復原處理。"
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.23.0/TTSTW_Setup_v2.23.0.exe",
+                    "version":  "2.23.0",
+                    "installer_sha256":  "11456be01336fba5a304f0416e8bc77160040865d9d7a87667b4010283d77a02",
+                    "notes":  "v2.23.0 頂級全引擎升級：新增 3 大雲端付費可商用 API（MiniMax Speech 2.8 HD、ElevenLabs v3/v2、Fish Audio S3 Pro，Windows DPAPI 硬體加密保存金鑰，免顯卡可安心發佈 IG/TikTok/Reels/FB），並新增 2 顆本機開源強勢引擎（Fun-CosyVoice 3.0 Apache-2.0 可商用實測 95.5 分＋Fish Audio S2-Pro 4B 實測 97.5 分含醒目限自用授權警示），全新雙列互斥引擎選擇器與完整實機 RTX 4090 驗收。"
                 }
 }
