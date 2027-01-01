@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2027-01-01T17:32:06.4460050+08:00",
+    "updated_at":  "2027-01-01T18:35:52.2793450+08:00",
     "windows":  {
                     "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.26.1/TTSTW_Setup_v2.26.1.exe",
-                    "version":  "2.26.1",
-                    "installer_sha256":  "601abcc13617fe5f4990cf59934aa247d0a1f08d7caf96757ca35fe120c43cf8",
-                    "notes":  "修正 MP4 匯出三項視覺細節：(1) 單字重開源字型（粉圓體／芫荽體／辰宇落雁體）自動關閉 Qt 與 libass 假粗體，徹底消除「來、到、衛」等字直劃變細破圖；(2) 無頭像時頂部醫師署名膠囊雙行文字完全置中對齊；(3) 重點知識卡改以完整子句累加，絕不再硬切 30 字截斷詞彙，並自動略過純開場寒暄句。"
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.27.0/TTSTW_Setup_v2.27.0.exe",
+                    "version":  "2.27.0",
+                    "installer_sha256":  "7c46b03a6040b9de08e0499c6c4b6654365b77278e63712d6548822a287d6d44",
+                    "notes":  "路線 A 實景電影質感大改版：離線內建 5 套原創雜誌級攝影與手繪水彩場景（晨光診間、植栽日光影、手繪水彩棉紙、深夜檯燈書房、晨曦海面），搭配 Ken Burns 呼吸推拉、電影光學上下雙向漸層暗角、片頭大標無重疊柔退為紀錄片刊頭、Apple 中央動態歌詞模式、盤古之白與安全語意換行、單字重台灣字型零假粗體、-14 LUFS 廣播響度與 RTX NVENC 加速。"
                 }
 }
