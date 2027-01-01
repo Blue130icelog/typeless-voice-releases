@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2027-01-01T08:01:14.6716905+08:00",
+    "updated_at":  "2027-01-01T08:19:14.8141896+08:00",
     "windows":  {
                     "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.16.0/TTSTW_Setup_v2.16.0.exe",
-                    "version":  "2.16.0",
-                    "installer_sha256":  "a64b1bbfcbef8b31053078add1bde6e8d8b05f29d4807931a83f083edd26d29f",
-                    "notes":  "個人錄音室升級 70 句黃金多樣性語料庫（補齊疑問句、完整英文、短句過場、長句換氣與數字醫療，全國／英不含台語）、新增錄音多樣性覆蓋進度條與一鍵跳至最缺分類，並支援 VoxCPM2 LoRA 依語料句數自動配適訓練步數（200–600 步）。"
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.17.0/TTSTW_Setup_v2.17.0.exe",
+                    "version":  "2.17.0",
+                    "installer_sha256":  "2d64e223efcff7ddb48cbf08e0f731f7c879a2f8cfcf1cd8cf1de0d6c111de7e",
+                    "notes":  "全面導入 6 項業界級專業工作室功能：離線神經品質守門員（Apache-2.0 3D-Speaker CAM++ 聲紋相似度＋MIT DNSMOS P.835 聽感擇優，同步支援媠聲台語擇優）、LoRA 訓練前語料品質自動篩選與多 Checkpoint 試聽對比對話框、長文邊算邊聽（第 1 句完成即開播）、雙人對談 Podcast 模式（雙聲線＋自然搶拍交疊＋講者前綴 .srt）、[pause:Xms] 精準停頓標記真實生效與單句改字重抽。"
                 }
 }
