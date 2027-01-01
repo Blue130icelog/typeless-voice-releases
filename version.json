@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2027-01-01T11:38:21.1924883+08:00",
+    "updated_at":  "2027-01-01T12:43:20.8619908+08:00",
     "windows":  {
                     "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.20.0/TTSTW_Setup_v2.20.0.exe",
-                    "version":  "2.20.0",
-                    "installer_sha256":  "a80762798f620a506964a372358879bf316a669800afe352a51436dd95b3c08c",
-                    "notes":  "TTS TW v2.20.0：1) 全 3 顆引擎主畫面新增「講話速度（0.70×–1.50× 連續自由滑桿＋4 顆快選膠囊）」，VoxCPM2 採用錄音室級 Rubber Band 保留共振峰不變調調速、藍鵲台灣與媠聲台語直連原生語速並同步縮放自然換氣停頓；2) 徹底改善語氣平淡問題：VoxCPM2 預設切換至可控複製＋無口音漂移之生動情緒導演，藍鵲台灣預設改用獨立聲紋模式解除平淡接續鎖定，兩者實測皆達 CER 0.0% 零錯字與更生動的抑揚頓挫。"
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.21.0/TTSTW_Setup_v2.21.0.exe",
+                    "version":  "2.21.0",
+                    "installer_sha256":  "512856cf57cb6131cb31cd67d67f67ffb1e3ed1306bd4b43ab568671cd65f6b1",
+                    "notes":  "TTS TW v2.21.0：1) 徹底解決前兩版悶聲含滷蛋問題：禁止對原本已乾淨的 TTS 合成音重複套用 DPDFNet 神經降噪，並以廣播級清晰咬字母帶（-2.0 dB @ 250 Hz 去悶濁、+2.4 dB @ 3.2 kHz 子音清晰、+1.8 dB @ 7.5 kHz 空氣感）重製全部 4 組內建示範音與輸出鏈，2–6 kHz 咬字清晰度大幅回升 +6.4 至 +8.6 dB、全數零錯字 CER 0.0%；2) 預設全面關閉半途串流自動播放（v11 遷移同步生效），改為等全部句子合成完畢再一次完整順暢播放。"
                 }
 }
