@@ -1,10 +1,10 @@
 {
-    "updated_at":  "2027-01-01T10:03:19.1183276+08:00",
+    "updated_at":  "2027-01-01T11:38:21.1924883+08:00",
     "windows":  {
                     "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.19.0/TTSTW_Setup_v2.19.0.exe",
-                    "version":  "2.19.0",
-                    "installer_sha256":  "60b8f79888abafac3fc3f7e674acd32deda3bb1770e152aa0cf291d30890a5a2",
-                    "notes":  "TTS TW v2.19.0：1) 導入 Apache-2.0 DPDFNet 48 kHz 全頻段神經語音降噪，內建 4 組台灣示範人聲、個人錄音室錄音／聲紋匯出與 VoxCPM2／藍鵲台灣母帶全面達成 -87 dB 錄音室純淨底噪，自動濾除冷氣壓縮機低頻與電風扇風切聲；2) 啟動保證預設使用系統內建台灣女聲（v10 遷移清除殘留重複預設、雲端同步防覆蓋、Podcast 預設雙系統聲線）；3) 系統設定與工作室大幅簡化為 3 選 1 白話語音品質模式與預設折疊專家細項。"
+                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.20.0/TTSTW_Setup_v2.20.0.exe",
+                    "version":  "2.20.0",
+                    "installer_sha256":  "a80762798f620a506964a372358879bf316a669800afe352a51436dd95b3c08c",
+                    "notes":  "TTS TW v2.20.0：1) 全 3 顆引擎主畫面新增「講話速度（0.70×–1.50× 連續自由滑桿＋4 顆快選膠囊）」，VoxCPM2 採用錄音室級 Rubber Band 保留共振峰不變調調速、藍鵲台灣與媠聲台語直連原生語速並同步縮放自然換氣停頓；2) 徹底改善語氣平淡問題：VoxCPM2 預設切換至可控複製＋無口音漂移之生動情緒導演，藍鵲台灣預設改用獨立聲紋模式解除平淡接續鎖定，兩者實測皆達 CER 0.0% 零錯字與更生動的抑揚頓挫。"
                 }
 }
