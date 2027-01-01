@@ -1,18 +1,18 @@
 {
-    "updated_at":  "2027-01-02T07:35:49.6877859+08:00",
-    "android":  {
-                    "version":  "1.1.0",
-                    "notes":  "全新 3D 翡翠極光玻璃球 Icon（對齊 Windows 版）、新增獨立「雲端」分頁支援 Google 帳號登入與加密同步，並全面重構 UX/UI 對標 Typeless TW Android。",
-                    "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-                    "direct_apk_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/android-v1.1.0/TTSTW_Android_v1.1.0.apk",
-                    "apk_sha256":  "bd14208cc5fe20cd8e9c8268fe0bc424484a9c58f3958d3b121cd9c8bec090fe",
-                    "apk_size":  17148335
-                },
-    "windows":  {
-                    "download_url":  "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-                    "direct_installer_url":  "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.33.4/TTSTW_Setup_v2.33.4.exe",
-                    "version":  "2.33.4",
-                    "installer_sha256":  "9bceea46747641ff27e32783ba9056c76d6ad6990581172ac77728b23ce63a61",
-                    "notes":  "• 新增區網伴侶 UDP 自動探索回應服務（埠 18766），支援 TTS TW Android v1.0.0 自動尋回電腦 RTX 3080 最新 DHCP IP 算力接力。\n• 更新發版清單保留機制，同步支援 Windows、macOS Apple Silicon 與 Android 跨平台版本資訊。"
-                }
+  "updated_at": "2027-01-02T07:45:00+08:00",
+  "android": {
+    "version": "1.1.1",
+    "notes": "修正 Fish Audio 雲端串流 WAV 標頭解析（不再出現『WAV 缺少 data 區塊』），並修正 Android 15 Edge-to-Edge 狀態列與手勢列安全間距，頂部深淺色與登入按鈕零遮擋。",
+    "download_url": "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
+    "direct_apk_url": "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/android-v1.1.1/TTSTW_Android_v1.1.1.apk",
+    "apk_sha256": "a979645a37aaafe52d3c02ef0e59b643262e4a72773e50eafedad9c8b3e19444",
+    "apk_size": 17148887
+  },
+  "windows": {
+    "download_url": "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
+    "direct_installer_url": "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.33.4/TTSTW_Setup_v2.33.4.exe",
+    "version": "2.33.4",
+    "installer_sha256": "9bceea46747641ff27e32783ba9056c76d6ad6990581172ac77728b23ce63a61",
+    "notes": "• 新增區網伴侶 UDP 自動探索回應服務（埠 18766），支援 TTS TW Android v1.0.0 自動尋回電腦 RTX 3080 最新 DHCP IP 算力接力。\n• 更新發版清單保留機制，同步支援 Windows、macOS Apple Silicon 與 Android 跨平台版本資訊。"
+  }
 }
