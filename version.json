@@ -1,18 +1,18 @@
 {
-  "updated_at": "2027-01-02T08:42:00+08:00",
+  "updated_at": "2027-01-02T09:14:00+08:00",
   "android": {
-    "version": "1.1.3",
-    "notes": "修復雲端同步「我的聲音」未下載參考音檔 WAV 導致 Fish Audio 退回隨機陌生人聲音之關鍵 Bug；加入防覆寫保護、自動從雲端語料自癒還原聲紋，以及合成前缺少參考音檔之明確提示。",
+    "version": "1.2.0",
+    "notes": "三大聲紋克隆升級：(1) 嚴格錄音室聲學篩選門檻（底噪 ≤ -42 dB、SNR ≥ 22 dB、最短 3s）；(2) 支援一次傳送最多 4 段不同語氣參考音給 Fish Audio 並跨裝置同步；(3) 支援一鍵上傳建立 Fish 官網私有模型（visibility=private）並自動同步 reference_id。",
     "download_url": "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-    "direct_apk_url": "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/android-v1.1.3/TTSTW_Android_v1.1.3.apk",
-    "apk_sha256": "4e02bf1d66b4e05e2a6ab21ddd8a65553bd0166647a83ae8de0fd4b10ae1d6b0",
-    "apk_size": 17150363
+    "direct_apk_url": "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/android-v1.2.0/TTSTW_Android_v1.2.0.apk",
+    "apk_sha256": "15e205255c3ad029f32e5bf74110e0a101db6d5380d13ca5f54d8624788e50be",
+    "apk_size": 17157831
   },
   "windows": {
     "download_url": "https://blue130icelog.github.io/typeless-tw-site/downloads.html#card-tts-tw",
-    "direct_installer_url": "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.33.4/TTSTW_Setup_v2.33.4.exe",
-    "version": "2.33.4",
-    "installer_sha256": "9bceea46747641ff27e32783ba9056c76d6ad6990581172ac77728b23ce63a61",
-    "notes": "• 新增區網伴侶 UDP 自動探索回應服務（埠 18766），支援 TTS TW Android 自動尋回家中電腦 GPU 最新 DHCP IP 算力接力。\n• 更新發版清單保留機制，同步支援 Windows、macOS Apple Silicon 與 Android 跨平台版本資訊。"
+    "direct_installer_url": "https://github.com/Blue130icelog/typeless-voice-releases/releases/download/v2.34.0/TTSTW_Setup_v2.34.0.exe",
+    "version": "2.34.0",
+    "installer_sha256": "bcaa78121d46b6c413ad86b8d928d9b9d83a77f7d734c8db1aaa6371d576fb2c",
+    "notes": "• 嚴格錄音室聲學篩選門檻（DNSMOS ≥ 3.18、清晰度 ≥ 3.45、背景純淨度 ≥ 3.85、底噪 ≤ -42 dB、SNR ≥ 22 dB），新增個人錄音室「嚴格篩選低品質」一鍵清洗功能。\n• Fish Audio 支援一次傳送最多 4 段不同語氣（自然／親切／專業／輕快）黃金參考音。\n• 支援一鍵上傳高品質多語氣語料至 Fish 官網建立私有模型（visibility=private）並透過 Google Drive 跨裝置同步 reference_id。"
   }
 }
